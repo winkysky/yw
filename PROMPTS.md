@@ -15,6 +15,7 @@
 | T3 | 左臂拿起盒盖，对齐并盖上盒子 | `Pick up the lid with the left arm, align and close the box.` |
 | T4 | 左臂取下放在盒底上的盒盖，并放到一旁 | `Remove the lid resting on the box base with the left arm and set it aside.` |
 | T5 | 左臂拿起手机并放进盒子 | `Pick up the phone with the left arm and place it into the box.` |
+Pick up the lid with the left arm, hook one corner onto the box, then press it closed.
 
 
 
